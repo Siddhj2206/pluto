@@ -11,8 +11,8 @@
 
 # renovate: datasource=docker depName=ubuntu
 base:
-  image: ubuntu:24.04
-  digest: sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+  image: ubuntu:26.04
+  digest: sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
 # Apt packages are resolved against the dated snapshot.ubuntu.com index, so
 # package versions are fixed rather than whatever the live archive serves. The
